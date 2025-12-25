@@ -1,0 +1,20 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-defenda-dev-42e90-authRole",
+      "UnauthRoleArn": "arn:aws:iam::003251772649:role/amplify-defenda-dev-42e90-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::003251772649:role/amplify-defenda-dev-42e90-authRole",
+      "Region": "us-east-1",
+      "DeploymentBucketName": "amplify-defenda-dev-42e90-deployment",
+      "UnauthRoleName": "amplify-defenda-dev-42e90-unauthRole",
+      "StackName": "amplify-defenda-dev-42e90",
+      "StackId": "arn:aws:cloudformation:us-east-1:003251772649:stack/amplify-defenda-dev-42e90/b85ed180-c3a4-11f0-80ba-0affd9fd1ed3",
+      "AmplifyAppId": "dlwu3mqpqax8j"
+    },
+    "categories": {
+      "auth": {
+        "defenda2be0c766": {}
+      }
+    }
+  }
+}
